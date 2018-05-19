@@ -4,7 +4,7 @@
 3 then need to store all the dependecies offered by space
 --use pip3 install -r requirements.txt
 4. need to make the change of the source code 
-   and build it use python setup.py build_ext --inplace
+   and build it use python3 setup.py build_ext --inplace
 5. then need to install your build
-   use sudo setup.py install.
+   use sudo python3 setup.py install.
 
